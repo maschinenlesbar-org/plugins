@@ -90,7 +90,7 @@ data:
     The data comes from the public bodies behind each API, under their own terms — public
     domain, attribution licences or custom provider terms — documented in
     <code>DATA_LICENSE.md</code> in each plugin's repository. The plugins, CLIs and MCP
-    servers are dual-licensed AGPL-3.0-or-later or commercial.
+    servers are licensed under AGPL-3.0-or-later.
 
 plugin:
   breadcrumb: Breadcrumb
@@ -140,7 +140,7 @@ footer:
   marketplace: >-
     A <a href="https://code.claude.com/docs/en/plugin-marketplaces">Claude Code plugin
     marketplace</a> by <a href="%org_url%">maschinenlesbar.org</a>
-  license: AGPL-3.0-or-later or commercial
+  license: AGPL-3.0-or-later
   tagline: The plugins provide the tool, not the data — each API's data has its own terms.
 
 categories: {}

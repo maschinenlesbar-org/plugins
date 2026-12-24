@@ -109,6 +109,6 @@ marketplace itself (a plugin that won't install, a broken link) belong here.
 
 ## License
 
-The marketplace and the plugins are dual-licensed **AGPL-3.0-or-later OR commercial** — see
+The marketplace and the plugins are licensed under **AGPL-3.0-or-later** — see
 [LICENSING.md](LICENSING.md). No external code contributions are accepted
 ([CONTRIBUTING.md](CONTRIBUTING.md)).

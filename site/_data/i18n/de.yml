@@ -92,8 +92,7 @@ data:
     Die Daten stammen von den öffentlichen Stellen hinter der jeweiligen API und unterliegen
     deren Bedingungen – gemeinfrei, Lizenzen mit Namensnennung oder eigene
     Nutzungsbedingungen –, dokumentiert in <code>DATA_LICENSE.md</code> im Repository des
-    jeweiligen Plugins. Plugins, CLIs und MCP-Server stehen unter AGPL-3.0-or-later oder einer
-    kommerziellen Lizenz.
+    jeweiligen Plugins. Plugins, CLIs und MCP-Server stehen unter AGPL-3.0-or-later.
 
 plugin:
   breadcrumb: Brotkrümelnavigation
@@ -143,7 +142,7 @@ footer:
   marketplace: >-
     Ein <a href="https://code.claude.com/docs/de/plugin-marketplaces">Plugin-Marketplace
     für Claude Code</a> von <a href="%org_url%">maschinenlesbar.org</a>
-  license: AGPL-3.0-or-later oder kommerziell
+  license: AGPL-3.0-or-later
   tagline: Die Plugins liefern das Werkzeug, nicht die Daten – für die Daten jeder API gelten eigene Bedingungen.
 
 categories:
