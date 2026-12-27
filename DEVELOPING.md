@@ -122,6 +122,9 @@ site/scripts/vendor-css.mjs    copies the pinned Fylgja stylesheets into assets/
   on, and translating them would drift from the SKILL.md files. Placeholders in the strings use
   `%name%` (Liquid can't have `}` inside `{{ }}`). Another language means a new
   `_data/i18n/<lang>.yml`, an entry in `languages:` in `_config.yml`, and a `site/<lang>/index.html`.
+- **Contact.** The home page's contact section and every page's footer link the Discord
+  server's invite, `discord_url` in `site/_config.yml` (the same value as on the organisation
+  website). The invite must be one that never expires.
 - **banira** compiles the components to `assets/js/` (`npm run build:js`) and checks them
   (`npm test` runs `banira test` and `banira lint --strict`). Both components progressively
   enhance plain HTML: without JavaScript every plugin and command is still shown.

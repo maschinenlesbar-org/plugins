@@ -92,6 +92,13 @@ data:
     <code>DATA_LICENSE.md</code> in each plugin's repository. The plugins, CLIs and MCP
     servers are licensed under AGPL-3.0-or-later.
 
+contact:
+  title: Contact
+  text: >-
+    Questions, ideas or feedback? Reach us on Discord: join the server and write to us
+    there.
+  link: Join the Discord server
+
 plugin:
   breadcrumb: Breadcrumb
   install_cli: "Install the <code>%bin%</code> CLI:"
@@ -140,6 +147,7 @@ footer:
   marketplace: >-
     A <a href="https://code.claude.com/docs/en/plugin-marketplaces">Claude Code plugin
     marketplace</a> by <a href="%org_url%">maschinenlesbar.org</a>
+  contact: Contact on Discord
   license: AGPL-3.0-or-later
   tagline: The plugins provide the tool, not the data — each API's data has its own terms.
 
