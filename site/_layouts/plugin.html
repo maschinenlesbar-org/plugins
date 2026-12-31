@@ -19,6 +19,7 @@ layout: default
   <header class="flow">
     <h1>{{ p.name }} <span class="badge">{{ l.category }}</span></h1>
     <p class="intro"{% if l.description_lang %} lang="{{ l.description_lang }}"{% endif %}>{{ l.description | escape }}</p>
+    <p><a href="{{ l.site_url }}">{{ t.plugin.site | replace: "%bin%", p.bin }} →</a></p>
   </header>
 
   <section class="flow">
@@ -84,6 +85,8 @@ layout: default
   <section class="flow">
     <h2>{{ t.plugin.details_title }}</h2>
     <dl class="details">
+      <dt>{{ t.plugin.site_label }}</dt>
+      <dd><a href="{{ l.site_url }}">{{ l.site_url | remove: "https://" }}</a></dd>
       <dt>{{ t.plugin.repository }}</dt>
       <dd><a href="https://github.com/{{ p.repo }}">{{ p.repo }}</a></dd>
       <dt>{{ t.plugin.cli }}</dt>

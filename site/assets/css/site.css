@@ -50,7 +50,8 @@ code {
 
 .site-header ul {
   display: flex;
-  gap: 1.25rem;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
   margin: 0;
 }
 
@@ -186,6 +187,7 @@ copy-command pre {
 
 .catalogue .card {
   flex: 1;
+  min-inline-size: 0;
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
@@ -197,6 +199,7 @@ copy-command pre {
 
 .card-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
   gap: 0.75rem;
@@ -221,6 +224,12 @@ copy-command pre {
   margin-block-start: auto !important;
   color: var(--muted);
   font-size: 0.875rem;
+}
+
+/* Above the card's own link, which covers the whole card */
+.tool-site {
+  position: relative;
+  z-index: 1;
 }
 
 /* Plugin page */

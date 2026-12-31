@@ -38,7 +38,7 @@ module Marketplace
 
       plugins = manifest.fetch("plugins").map do |entry|
         plugin = load_plugin(entry, File.join(cache, "#{entry["name"]}@#{entry.dig("source", "ref")}"), git_base)
-        plugin.merge("i18n" => languages.to_h { |lang| [lang, localize(plugin, i18n.fetch(lang), lang, default_lang)] })
+        plugin.merge("i18n" => languages.to_h { |lang| [lang, localize(plugin, i18n.fetch(lang), lang, default_lang, site.config.fetch("org_url"))] })
       end
 
       site.data["marketplace"] = {
@@ -93,7 +93,7 @@ module Marketplace
       end
     end
 
-    def localize(plugin, strings, lang, default_lang)
+    def localize(plugin, strings, lang, default_lang, org_url)
       name = plugin["name"]
       description = strings.dig("plugins", name)
       category = strings.dig("categories", plugin["category"])
@@ -107,6 +107,8 @@ module Marketplace
         # Set when the text shown is the English fallback, so it can be marked lang="en".
         "description_lang" => (localized || lang == default_lang) ? nil : default_lang,
         "category" => category || plugin["category"],
+        # Every tool's website has the default language at its root, the others under /<lang>/.
+        "site_url" => "#{org_url}#{plugin["site"]}/#{lang == default_lang ? "" : "#{lang}/"}",
         "search" => [plugin["search"], localized, category].compact.join(" ").downcase,
       }
     end
@@ -127,6 +129,8 @@ module Marketplace
       entry.merge(
         "repo" => source["repo"],
         "ref" => source["ref"],
+        # The tool's own website, named after its repository (see `site_url` in localize).
+        "site" => source["repo"].split("/").last,
         "version" => plugin_json["version"],
         "package" => cli["package"],
         "bin" => cli["bin"],

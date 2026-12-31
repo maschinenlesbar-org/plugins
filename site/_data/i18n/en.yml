@@ -51,6 +51,8 @@ catalogue:
   title: Plugins
   meta: "%skills% skills · <code>%bin%</code> CLI"
   mcp: MCP server
+  site: Website
+  more_title: Tools without a plugin
 
 filter:
   placeholder: Filter by name, topic or API…
@@ -101,6 +103,8 @@ contact:
 
 plugin:
   breadcrumb: Breadcrumb
+  site: "Website of <code>%bin%</code>: commands, guide and examples"
+  site_label: Website
   install_cli: "Install the <code>%bin%</code> CLI:"
   add_marketplace: "Add the marketplace (once):"
   install_plugin: "Install the plugin:"
@@ -147,6 +151,7 @@ footer:
   marketplace: >-
     A <a href="https://code.claude.com/docs/en/plugin-marketplaces">Claude Code plugin
     marketplace</a> by <a href="%org_url%">maschinenlesbar.org</a>
+  search: Search (in German)
   contact: Contact on Discord
   license: AGPL-3.0-or-later
   tagline: The plugins provide the tool, not the data — each API's data has its own terms.

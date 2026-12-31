@@ -122,6 +122,10 @@ site/scripts/vendor-css.mjs    copies the pinned Fylgja stylesheets into assets/
   on, and translating them would drift from the SKILL.md files. Placeholders in the strings use
   `%name%` (Liquid can't have `}` inside `{{ }}`). Another language means a new
   `_data/i18n/<lang>.yml`, an entry in `languages:` in `_config.yml`, and a `site/<lang>/index.html`.
+- **The tools' own websites.** Every plugin page and every card links to
+  `https://maschinenlesbar.org/<repository>/` (German: `…/de/`); the address is made from the
+  repository's name in `marketplace.rb`. A tool that has a website but no plugin goes into
+  `tools_without_plugin` in `_config.yml`, with a sentence in each language.
 - **Contact.** The home page's contact section and every page's footer link the Discord
   server's invite, `discord_url` in `site/_config.yml` (the same value as on the organisation
   website). The invite must be one that never expires.

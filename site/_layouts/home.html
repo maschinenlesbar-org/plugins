@@ -69,12 +69,20 @@ layout: default
             <span class="badge">{{ l.category }}</span>
           </div>
           <p{% if l.description_lang %} lang="{{ l.description_lang }}"{% endif %}>{{ l.description | escape }}</p>
-          <p class="meta">{{ t.catalogue.meta | replace: "%skills%", p.skills.size | replace: "%bin%", p.bin }}{% if p.mcp %} · {{ t.catalogue.mcp }}{% endif %}</p>
+          <p class="meta">{{ t.catalogue.meta | replace: "%skills%", p.skills.size | replace: "%bin%", p.bin }}{% if p.mcp %} · {{ t.catalogue.mcp }}{% endif %} · <a class="tool-site" href="{{ l.site_url }}">{{ t.catalogue.site }}<span class="sr-only"> {{ p.name }}</span></a></p>
         </article>
       </li>
       {%- endfor %}
     </ul>
   </plugin-filter>
+  {%- if site.tools_without_plugin.size > 0 %}
+  <h3>{{ t.catalogue.more_title }}</h3>
+  <ul>
+    {%- for tool in site.tools_without_plugin %}
+    <li><a href="{{ site.org_url | append: tool.site }}/{% unless page.lang == site.default_lang %}{{ page.lang }}/{% endunless %}">{{ tool.name }}</a>: {{ tool[page.lang] | escape }}</li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
 </section>
 
 <section id="teams" class="flow">
