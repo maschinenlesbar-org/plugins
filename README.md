@@ -9,10 +9,9 @@ Each plugin lives in its CLI's own repository, next to the code it drives, and i
 here to a release tag of that repository. The skills teach Claude which CLI commands to run
 and how to read their JSON; they don't call the APIs themselves.
 
-**Website:** <https://maschinenlesbar.org/plugins/> (English) ·
-<https://maschinenlesbar.org/plugins/de/> (Deutsch) — a searchable catalogue with a
-page per plugin listing its skills and install commands, and the commands for the API's
-MCP server (on npm and as a container image on `ghcr.io`), which works without the plugin.
+**Website:** <https://maschinenlesbar.org/tools/> (English) ·
+<https://maschinenlesbar.org/de/tools/> (Deutsch) — the list of all tools. Each has its own
+website with the commands, the MCP server and the plugin.
 
 ## Install
 
