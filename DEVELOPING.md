@@ -107,8 +107,12 @@ site/_includes/copy.html       a localised <copy-command>
 site/components/*.ts           banira web components: <copy-command>, <plugin-filter>
 site/assets/css/site.css       site styles on top of Fylgja
 site/scripts/vendor-css.mjs    copies the pinned Fylgja stylesheets into assets/vendor/
+site/kit.json                  version and checksums of the files shared with the other websites
 ```
 
+- **Shared files.** The files listed in `site/kit.json` are copies. Change them in `kit/` of
+  the organisation website's repository and copy them with `node kit/sync.mjs` there; the
+  build stops if one was edited here. The colours in `site.css` have to match `kit/tokens.css`.
 - **Content comes from the plugins.** Descriptions, categories and keywords come from the
   marketplace entries; the skill list, plugin version, CLI package and MCP server (package,
   command, image) from each repo at its pinned tag. Apart from the German translations, nothing plugin-specific is written by hand,
