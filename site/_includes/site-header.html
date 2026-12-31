@@ -1,0 +1,26 @@
+{%- comment -%}
+  The header of every website: maschinenlesbar.org, the part this site is, its menu, the
+  language. Parameters: `part` and `part_href` (left out on the organisation website) and
+  `menu` (the <li> elements). Reads `alternates`, the page in all languages, from the layout.
+{%- endcomment -%}
+{%- include shell.html -%}
+<a class="sr-only skip-link" href="#main">{{ shell.skip }}</a>
+
+  <header class="site-header">
+    <nav class="container" aria-label="{{ shell.menu }}">
+      <div class="site-names">
+        <a class="brand" href="{{ family }}">maschinenlesbar<span class="brand-tld">.org</span></a>
+        {%- if include.part %}
+        <a class="part" href="{{ include.part_href }}">{{ include.part }}</a>
+        {%- endif %}
+      </div>
+      <ul role="list">
+        {{ include.menu | strip }}
+        {%- for alt in alternates %}
+        {%- unless alt.lang == page.lang %}
+        <li class="lang-switch"><a href="{{ alt.url | relative_url }}" hreflang="{{ alt.lang }}" lang="{{ alt.lang }}"><span class="sr-only" lang="{{ page.lang }}">{{ shell.language }}: </span>{{ site.data.i18n[alt.lang].name }}</a></li>
+        {%- endunless %}
+        {%- endfor %}
+      </ul>
+    </nav>
+  </header>

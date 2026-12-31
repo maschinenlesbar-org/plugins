@@ -6,7 +6,7 @@
 name: English
 
 site:
-  title: maschinenlesbar.org plugins
+  title: Tools — maschinenlesbar.org
   # The home page's <title>.
   home_title: "Claude Code plugins for German public-sector APIs — maschinenlesbar.org"
   description: >-
@@ -14,13 +14,9 @@ site:
     weather, water levels, energy, warnings and more, each driving a maschinenlesbar.org CLI.
 
 nav:
-  label: Main
-  plugins: Plugins
-  install: Install
+  plugins: Catalogue
+  install: Installation
   mcp: MCP
-  github: GitHub
-  language: Language
-  skip: Skip to content
 
 hero:
   eyebrow: Claude Code plugin marketplace
@@ -32,7 +28,7 @@ hero:
     server, for Claude and any other MCP client.
 
 install:
-  title: Install
+  title: Installation
   step1_title: Add the marketplace
   step1_text: "Once, inside Claude Code:"
   step2_title: Install the CLI
@@ -48,7 +44,7 @@ install:
     installed. Pick up new releases with <code>/plugin marketplace update %name%</code>.
 
 catalogue:
-  title: Plugins
+  title: Catalogue
   meta: "%skills% skills · <code>%bin%</code> CLI"
   mcp: MCP server
   site: Website
@@ -148,11 +144,8 @@ notfound:
   org: maschinenlesbar.org
 
 footer:
-  marketplace: >-
-    A <a href="https://code.claude.com/docs/en/plugin-marketplaces">Claude Code plugin
-    marketplace</a> by <a href="%org_url%">maschinenlesbar.org</a>
-  search: Search (in German)
-  contact: Contact on Discord
+  marketplace: Claude Code plugin marketplace
+  marketplace_url: https://code.claude.com/docs/en/plugin-marketplaces
   license: AGPL-3.0-or-later
   tagline: The plugins provide the tool, not the data — each API's data has its own terms.
 

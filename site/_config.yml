@@ -6,7 +6,7 @@ url: https://maschinenlesbar.org
 baseurl: /plugins
 repository: maschinenlesbar-org/plugins
 org_url: https://maschinenlesbar.org/
-search_url: https://suche.maschinenlesbar.org/
+npm_scope: maschinenlesbar.org
 
 # Tools with a website but no plugin; listed below the catalogue. `site` is the path under org_url.
 tools_without_plugin:
@@ -16,7 +16,7 @@ tools_without_plugin:
     de: Kleine Anfragen aus dem Bundestag und allen sechzehn Landtagen in einem einheitlichen Format.
 
 # How to get in touch: the invite link of the Discord server, the same one as on the
-# organisation website. The home page's contact section and every page's footer link it.
+# organisation website. The home page's contact section links it.
 discord_url: https://discord.gg/dX3fs8nGZk
 
 # Read by _plugins/marketplace.rb.

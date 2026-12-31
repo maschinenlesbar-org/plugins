@@ -6,29 +6,25 @@
 name: Deutsch
 
 site:
-  title: maschinenlesbar.org Plugins
-  home_title: "Plugins für Claude Code zu APIs aus Staat und Verwaltung — maschinenlesbar.org"
+  title: Tools – maschinenlesbar.org
+  home_title: "Plugins für Claude Code zu APIs aus Staat und Verwaltung – maschinenlesbar.org"
   description: >-
     Claude-Code-Plugins für offene APIs aus Staat und Verwaltung in Deutschland – Parlament,
     Statistik, Wetter, Pegelstände, Energie, Warnungen und mehr, jeweils mit einer CLI von
     maschinenlesbar.org.
 
 nav:
-  label: Hauptnavigation
-  plugins: Plugins
+  plugins: Katalog
   install: Installation
   mcp: MCP
-  github: GitHub
-  language: Sprache
-  skip: Zum Inhalt springen
 
 hero:
   eyebrow: Plugin-Marketplace für Claude Code
   title: Offene Daten aus Staat und Verwaltung – direkt in Claude
   intro: >-
-    %plugins% Plugins mit %skills% Skills bringen Claude bei, die Kommandozeilen-Werkzeuge
+    %plugins% Plugins mit %skills% Skills bringen Claude bei, die Kommandozeilen-Tools
     von maschinenlesbar.org zu nutzen – für Bundestag und Bundesrat, amtliche Statistik,
-    Wetter und Pegelstände, Energie, Warnungen, Stellenangebote und mehr. Jedes Werkzeug
+    Wetter und Pegelstände, Energie, Warnungen, Stellenangebote und mehr. Jedes Tool
     gibt es auch als MCP-Server, für Claude und jeden anderen MCP-Client.
 
 install:
@@ -49,7 +45,7 @@ install:
     CLI. Neue Versionen holen Sie mit <code>/plugin marketplace update %name%</code>.
 
 catalogue:
-  title: Plugins
+  title: Katalog
   meta: "%skills% Skills · CLI <code>%bin%</code>"
   mcp: MCP-Server
   site: Website
@@ -150,11 +146,8 @@ notfound:
   org: maschinenlesbar.org
 
 footer:
-  marketplace: >-
-    Ein <a href="https://code.claude.com/docs/de/plugin-marketplaces">Plugin-Marketplace
-    für Claude Code</a> von <a href="%org_url%">maschinenlesbar.org</a>
-  search: Suche
-  contact: Kontakt über Discord
+  marketplace: Plugin-Marketplace für Claude Code
+  marketplace_url: https://code.claude.com/docs/de/plugin-marketplaces
   license: AGPL-3.0-or-later
   tagline: Die Plugins liefern das Werkzeug, nicht die Daten – für die Daten jeder API gelten eigene Bedingungen.
 

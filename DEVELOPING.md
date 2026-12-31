@@ -105,14 +105,15 @@ site/_layouts/                 default.html (shell, language switch, hreflang), 
 site/index.html, site/de/      the two home pages (front matter only)
 site/_includes/copy.html       a localised <copy-command>
 site/components/*.ts           banira web components: <copy-command>, <plugin-filter>
-site/assets/css/site.css       site styles on top of Fylgja
+site/assets/css/site.css       what only this site needs on top of Fylgja and the kit's two stylesheets
 site/scripts/vendor-css.mjs    copies the pinned Fylgja stylesheets into assets/vendor/
 site/kit.json                  version and checksums of the files shared with the other websites
 ```
 
 - **Shared files.** The files listed in `site/kit.json` are copies. Change them in `kit/` of
   the organisation website's repository and copy them with `node kit/sync.mjs` there; the
-  build stops if one was edited here. The colours in `site.css` have to match `kit/tokens.css`.
+  build stops if one was edited here. Header, footer, their texts (`_data/shell.yml`) and the
+  shared colours are among them; the menu is in `_layouts/default.html`.
 - **Content comes from the plugins.** Descriptions, categories and keywords come from the
   marketplace entries; the skill list, plugin version, CLI package and MCP server (package,
   command, image) from each repo at its pinned tag. Apart from the German translations, nothing plugin-specific is written by hand,
@@ -130,15 +131,15 @@ site/kit.json                  version and checksums of the files shared with th
   `https://maschinenlesbar.org/<repository>/` (German: `…/de/`); the address is made from the
   repository's name in `marketplace.rb`. A tool that has a website but no plugin goes into
   `tools_without_plugin` in `_config.yml`, with a sentence in each language.
-- **Contact.** The home page's contact section and every page's footer link the Discord
-  server's invite, `discord_url` in `site/_config.yml` (the same value as on the organisation
+- **Contact.** The home page's contact section links the Discord server's invite,
+  `discord_url` in `site/_config.yml` (the same value as on the organisation
   website). The invite must be one that never expires.
 - **banira** compiles the components to `assets/js/` (`npm run build:js`) and checks them
   (`npm test` runs `banira test` and `banira lint --strict`). Both components progressively
   enhance plain HTML: without JavaScript every plugin and command is still shown.
 - **Fylgja** (`@fylgja/tokens`, `base`, `theme`, `utilities`, `card`, `badge`) is installed
   from npm at pinned versions and served from the site itself, not a CDN. The brand colour
-  is `--brand` in `site.css`; dark mode follows `prefers-color-scheme`.
+  is `--brand` in `tokens.css`, from the kit; dark mode follows `prefers-color-scheme`.
 
 Build and preview locally (Node ≥ 22.12, Ruby 3.4, Bundler):
 
